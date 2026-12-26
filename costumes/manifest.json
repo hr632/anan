@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "pet": {
+    "name": "Anan",
+    "repository": "https://github.com/hr632/anan",
+    "raw_base_url": "https://raw.githubusercontent.com/hr632/anan/main",
+    "default_description": "Fluffy seal-bicolor Ragdoll doll who pretends to be asleep with a sneaky one-eye peek, rockets around in house zoomies, and adores her feathered orange carrot toy."
+  },
+  "override_costume_id": null,
+  "default": {
+    "id": "classic",
+    "label": "Classic Anan",
+    "path": "Anan.png",
+    "bytes": 2542162,
+    "sha256": "c4fe8cef0dde94814f48eb44bd0feee2fb89b95a15a1cdae39e676c022f7b69c",
+    "description": "Fluffy seal-bicolor Ragdoll doll who pretends to be asleep with a sneaky one-eye peek, rockets around in house zoomies, and adores her feathered orange carrot toy."
+  },
+  "seasons": [
+    {
+      "id": "spring-ribbon-collar",
+      "label": "Spring Pastel Ribbon Collar",
+      "enabled": false,
+      "start_mmdd": "03-20",
+      "end_mmdd": "06-20",
+      "path": "costumes/spring-ribbon-collar/Anan.png",
+      "bytes": null,
+      "sha256": null,
+      "description": "Anan wearing a soft spring ribbon collar, pretending to sleep with a sneaky peek and playing with her feathered carrot toy."
+    },
+    {
+      "id": "autumn-halloween",
+      "label": "Autumn / Spooky Season Collar",
+      "enabled": false,
+      "start_mmdd": "10-01",
+      "end_mmdd": "11-05",
+      "path": "costumes/autumn-halloween/Anan.png",
+      "bytes": null,
+      "sha256": null,
+      "description": "Anan in her autumn festive collar, zooming around the house and pouncing on her feathered carrot toy."
+    },
+    {
+      "id": "winter-holiday",
+      "label": "Winter & Holiday Cozy Cape",
+      "enabled": false,
+      "start_mmdd": "12-01",
+      "end_mmdd": "01-05",
+      "path": "costumes/winter-holiday/Anan.png",
+      "bytes": null,
+      "sha256": null,
+      "description": "Anan in her cozy winter holiday outfit, pretending to be asleep and bunny-kicking her feathered carrot toy."
+    }
+  ]
+}
